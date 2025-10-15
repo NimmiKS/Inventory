@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects Table</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <div class="logo-icon">📦</div>
+                <div class="logo-text">Logo Here</div>
+            </div>
+            <nav class="nav">
+                <a href="#" class="nav-item active">SAN</a>
+                <a href="#" class="nav-item">SWITCH</a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <div class="header">
+                <div class="page-info">Pages /</div>
+                
+            </div>
+
+            <!-- Projects Table Section -->
+            <div class="table-container">
+                <div class="table-header">
+                    <h2>Projects table</h2>
+                    <div class="tabs">
+                        <button class="tab active" data-vendor="emc">EMC</button>
+                        <button class="tab" data-vendor="vendor2">Vendor 2</button>
+                        <button class="tab" data-vendor="vendor3">Vendor 3</button>
+                    </div>
+                    <div class="search-box">
+                        <label>Search:</label>
+                        <input type="text" id="searchInput" placeholder="">
+                    </div>
+                </div>
+
+                <button class="export-btn">Excel</button>
+
+                <table class="projects-table">
+                    <thead>
+                        <tr>
+                            <th>SL NO</th>
+                            <th>INVENTORY</th>
+                            <th>CAPACITY</th>
+                            <th>VMAX</th>
+                            <th>CN</th>
+                            <th>SUBS</th>
+                            <th>ALOCA</th>
+                            <th>PERCENT</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tableBody">
+                        <!-- Data will be loaded dynamically -->
+                    </tbody>
+                </table>
+
+                <div class="pagination">
+                    <div class="pagination-info" id="paginationInfo">
+                        Showing 1 to 10 of 13 entries
+                    </div>
+                    <div class="pagination-controls">
+                        <button class="pagination-btn" id="prevBtn">Previous</button>
+                        <button class="pagination-btn page-number active" data-page="1">1</button>
+                        <button class="pagination-btn page-number" data-page="2">2</button>
+                        <button class="pagination-btn" id="nextBtn">Next</button>
+                    </div>
+                </div>
+            </div>
+
+            <footer class="footer">
+                © 2025, made with by for a better web.
+            </footer>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
